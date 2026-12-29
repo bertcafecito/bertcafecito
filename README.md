@@ -9,16 +9,18 @@
   <a href="https://github.com/cafecitosoftware"><img alt="Cafecito Software" src="https://img.shields.io/badge/Cafecito-Software-D7A56D?style=flat-square&logo=github&logoColor=211710"></a>
 </p>
 
-## About me ☕
+## Hey, I'm Bert Cafecito ☕
 
-Hey, I'm **Bert Cafecito** — a software and data engineering leader, independent developer, and founder of [Cafecito Software](https://github.com/cafecitosoftware).
+**Software & data engineering leader · Open-source developer · Founder of Cafecito Software**
 
-With over a decade of experience in software engineering, I enjoy designing reliable data platforms, mentoring engineers, and turning everyday ideas into useful software. Outside of work, you'll find me exploring open-source projects, indie game development, and the next problem worth solving.
+I build reliable software, help engineers grow, and turn everyday curiosities into useful projects. With over a decade in software engineering, I care about systems that are easy to operate, code that is easy to maintain, and teams that keep learning.
 
-- **Engineering:** data platforms, scalable architecture, Python, cloud services, and developer tooling.
-- **Leadership:** building healthy engineering teams, mentorship, code quality, and continuous improvement.
-- **Building in public:** sharing what I learn, shipping practical tools, and making it easier for others to contribute.
-- **Beyond code:** gaming, family, and a good cafecito.
+### What I'm building and exploring
+
+- **Data engineering:** reliable pipelines, data quality, cloud architecture, and automation.
+- **Developer experience:** Python tooling, APIs, CI/CD, and practical AI-assisted development.
+- **Engineering leadership:** mentorship, thoughtful technical decisions, and sustainable delivery.
+- **Independent development:** open-source experiments and indie games through [Cafecito Software](https://github.com/cafecitosoftware).
 
 ## Featured projects 🚀
 
@@ -54,18 +56,25 @@ Explore more on [my GitHub repositories](https://github.com/bertcafecito?tab=rep
 
 **Certification:** AWS Certified Cloud Practitioner.
 
-## What you'll find here
+## Building in public
 
-- Practical software engineering and data engineering experiments
-- Open-source utilities, reusable templates, and hobby projects
-- Technical lessons learned while building and iterating
-- A focus on clear documentation, maintainability, and collaboration
+I share practical lessons, project discoveries, and the occasional coffee-fueled experiment.
 
-## Let's connect & build together 🤝
+| Day | What I share |
+| :--- | :--- |
+| Monday | Engineering Insights — practical software and data engineering lessons |
+| Wednesday | Building with Cafecito — open-source projects, tools, and development experiments |
+| Friday | Cafecito Friday — leadership, learning, and reflections on building software |
 
-If a project helps you, consider starring it, sharing it with someone who could use it, or opening an issue with feedback. Contributions and constructive conversations are always welcome.
+Find me on [X](https://x.com/bertcafecito) and [Bluesky](https://bsky.app/profile/bertcafecito.bsky.social) for updates and conversations.
 
-Follow along on [X](https://x.com/bertcafecito) and [Bluesky](https://bsky.app/profile/bertcafecito.bsky.social), or read my technical writing on [DEV Community](https://dev.to/bertcafecito).
+## Let's build something together 🤝
+
+- **Explore:** browse [my repositories](https://github.com/bertcafecito?tab=repositories) and [Cafecito Software](https://github.com/cafecitosoftware).
+- **Contribute:** suggest improvements, report issues, or submit a pull request to a project that interests you.
+- **Support:** if a repository is useful to you, give it a star or share it with someone who might enjoy it.
+
+Good software starts with curiosity, improves through collaboration, and grows through consistent effort.
 
 ---
 
