@@ -6,6 +6,7 @@
   <a href="https://x.com/bertcafecito"><img alt="X: @bertcafecito" src="https://img.shields.io/badge/X-@bertcafecito-211710?style=flat-square&logo=x&logoColor=FFF4E4"></a>
   <a href="https://bsky.app/profile/bertcafecito.bsky.social"><img alt="Bluesky" src="https://img.shields.io/badge/Bluesky-@bertcafecito-79543B?style=flat-square&logo=bluesky&logoColor=FFF4E4"></a>
   <a href="https://dev.to/bertcafecito"><img alt="DEV Community" src="https://img.shields.io/badge/DEV-Articles-211710?style=flat-square&logo=devdotto&logoColor=FFF4E4"></a>
+  <a href="https://www.kaggle.com/bertcafecito"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-Datasets-79543B?style=flat-square&logo=kaggle&logoColor=FFF4E4"></a>
   <a href="https://github.com/cafecitosoftware"><img alt="Cafecito Software" src="https://img.shields.io/badge/Cafecito-Software-D7A56D?style=flat-square&logo=github&logoColor=211710"></a>
 </p>
 
@@ -22,11 +23,20 @@ I build reliable software, help engineers grow, and turn everyday curiosities in
 - **Engineering leadership:** mentorship, thoughtful technical decisions, and sustainable delivery.
 - **Independent development:** open-source experiments and indie games through [Cafecito Software](https://github.com/cafecitosoftware).
 
+## Recent milestones ☕
+
+- **[Cafecito 2026 Rewind](https://bertcafecito.github.io/cafecito-2026-rewind/)** — shipped an interactive year-in-review archive for the DEV New Year Challenge, combining public GitHub data, project stories, and a Gemini-powered archive guide built with Cloudflare Workers.
+- **[Cafecito Software](https://cafecitosoftware.github.io/cafecito-software-website/)** — launched my independent studio website using Hugo, GitHub Pages, automated validation, and Pagefind search.
+- **[Oreo Flavors](https://cafecitosoftware.github.io/oreo-flavors/)** — grew a simple checklist into a searchable tasting tracker with a private browser-based tasting journal, structured data, and community contribution workflows.
+- **[Kaggle dataset](https://www.kaggle.com/datasets/bertcafecito/oreo-flavors)** — made the Oreo catalog available as a documented CSV/JSON dataset for exploration and analysis.
+
 ## Featured projects 🚀
 
 | Project | What it does |
 | :--- | :--- |
-| 🍪 [Oreo Flavors](https://github.com/cafecitosoftware/oreo-flavors) | An independent, community-maintained checklist for exploring Oreo flavors and tracking tastings. |
+| 🍪 [Oreo Flavors](https://github.com/cafecitosoftware/oreo-flavors) | Community-maintained flavor catalog, web tasting tracker, and open dataset. |
+| ☕ [Cafecito 2026 Rewind](https://github.com/bertcafecito/cafecito-2026-rewind) | Interactive developer archive with reproducible GitHub data and a grounded AI barista. |
+| 🌐 [Cafecito Software Website](https://github.com/cafecitosoftware/cafecito-software-website) | Studio website with static publishing, search, SEO, and automated quality checks. |
 | 🎴 [InkCollector](https://github.com/bertcafecito/inkcollector) | A Python command-line tool for collecting Disney Lorcana trading card data. |
 | 🧰 [Py-Toolbelt](https://github.com/bertcafecito/py-toolbelt) | Python utilities and ready-to-use scripts for everyday developer tasks. |
 | 🗃️ [Data Hub Template](https://github.com/bertcafecito/data-hub-template) | A reusable foundation for organizing data science projects, notebooks, processing scripts, and datasets. |
@@ -52,9 +62,21 @@ Explore more on [my GitHub repositories](https://github.com/bertcafecito?tab=rep
 ![Git](https://img.shields.io/badge/Git-211710?style=flat-square&logo=git&logoColor=D7A56D)
 ![Scrapy](https://img.shields.io/badge/Scrapy-79543B?style=flat-square&logo=scrapy&logoColor=FFF4E4)
 
-**Also exploring:** GameMaker, indie game development, AI-assisted development, and new ways to improve developer experience.
+**Also building with or exploring:** Hugo, JavaScript, Google Gemini, Cloudflare Workers, GameMaker, Godot, LÖVE, and AI-assisted development.
 
 **Certification:** AWS Certified Cloud Practitioner.
+
+## Writing & data exploration
+
+- **DEV Community:** [Cafecito 2026 Rewind: A Year in Code, Coffee, and Curiosity](https://dev.to/bertcafecito/cafecito-2026-rewind-a-year-in-code-coffee-and-curiosity-19d1) — the story behind my year-end archive and DEV challenge submission.
+- **Kaggle:** [Oreo Flavors dataset](https://www.kaggle.com/datasets/bertcafecito/oreo-flavors) — an example of turning everyday curiosity into structured, reusable data.
+
+## Looking ahead to 2027
+
+- Earn two additional AWS certifications and continue deepening my cloud architecture and data engineering skills.
+- Grow the Oreo Flavors community toward 50 GitHub stars through useful features, documentation, and contributions.
+- Ship more small, finished projects and explore indie game development.
+- Share more practical engineering lessons while making room for a sustainable pace of learning and building.
 
 ## Building in public
 
